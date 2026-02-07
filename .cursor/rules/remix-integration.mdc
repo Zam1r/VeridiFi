@@ -1,0 +1,46 @@
+# Remix Ethereum Integration
+
+This project is configured to work with Remix Ethereum IDE through remixd.
+
+## Setup Instructions
+
+1. **Install remixd** (if not already installed):
+   ```bash
+   npm install -g @remix-project/remixd
+   ```
+
+2. **Connect to Remix**:
+   - Run the connection script:
+     - **macOS/Linux**: `./connect-remix.sh`
+     - **Windows**: `connect-remix.bat`
+   - Or manually run:
+     ```bash
+     remixd -s . --remix-ide https://remix.ethereum.org
+     ```
+
+3. **In Remix IDE**:
+   - Go to https://remix.ethereum.org
+   - Click on the **File Explorer** icon (left sidebar)
+   - Click **Connect to localhost** button
+   - Select **localhost** from the dropdown
+   - Your local files will now appear in Remix
+
+## Workflow
+
+1. **Edit in Cursor**: Make changes to your Solidity files in Cursor
+2. **Save files**: Changes are automatically synced to Remix
+3. **Compile in Remix**: Use Remix's Solidity compiler
+4. **Deploy in Remix**: Deploy to your chosen network (Coston2, etc.)
+
+## Notes
+
+- Keep the remixd connection running while working
+- Files edited in Cursor will appear in Remix automatically
+- You can also edit files in Remix, and they'll sync back to your local filesystem
+- The connection is bidirectional - changes in either editor sync to the other
+
+## Troubleshooting
+
+- If connection fails, make sure no firewall is blocking port 65520
+- Restart remixd if files don't appear in Remix
+- Check that you're using the correct Remix URL (https://remix.ethereum.org)
