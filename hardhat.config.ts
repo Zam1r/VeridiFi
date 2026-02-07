@@ -24,7 +24,7 @@ const config: HardhatUserConfig = {
   networks: {
     coston2: {
       url: "https://coston2-api.flare.network/ext/C/rpc",
-      accounts: getPrivateKey(),
+      accounts: process.env.PRIVATE_KEY ? [process.env.PRIVATE_KEY] : [],
       chainId: 114,
     },
   },
