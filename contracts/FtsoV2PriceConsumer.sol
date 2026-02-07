@@ -57,7 +57,6 @@ contract FtsoV2PriceConsumer {
      */
     function trade(bytes21 feedId)
         external
-        view
         returns (
             bool success,
             uint256 price,
