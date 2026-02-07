@@ -35,7 +35,6 @@ contract FtsoV2PriceConsumer {
      */
     function getLatestPrices()
         external
-        view
         returns (
             uint256 btcValue,
             int8 btcDecimals,
