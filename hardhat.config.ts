@@ -15,6 +15,12 @@ const config: HardhatUserConfig = {
       },
     },
   },
+  paths: {
+    sources: "./contracts",
+    tests: "./test",
+    cache: "./cache",
+    artifacts: "./artifacts",
+  },
   networks: {
     coston2: {
       url: "https://coston2-api.flare.network/ext/C/rpc",
