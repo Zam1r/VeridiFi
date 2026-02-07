@@ -5,7 +5,7 @@ import {FtsoV2Interface} from "@flarenetwork/flare-periphery-contracts/coston2/F
 import {ContractRegistry} from "@flarenetwork/flare-periphery-contracts/coston2/ContractRegistry.sol";
 
 contract VeridiFiCore {
-    IFtsoV2 public ftsoV2;
+    FtsoV2Interface public ftsoV2;
     IContractRegistry public contractRegistry;
 
     // Official 2026 Coston2 Feed IDs
