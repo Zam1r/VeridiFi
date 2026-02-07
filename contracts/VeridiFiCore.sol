@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 pragma solidity >=0.8.0 <0.9.0;
 
-import "@flarenetwork/flare-periphery-contracts/coston2/ftso/userInterfaces/IFtsoV2.sol";
+import {FtsoV2Interface} from "@flarenetwork/flare-periphery-contracts/coston2/FtsoV2Interface.sol";
 import "@flarenetwork/flare-periphery-contracts/coston2/util-contracts/userInterfaces/IContractRegistry.sol";
 
 contract VeridiFiCore {
