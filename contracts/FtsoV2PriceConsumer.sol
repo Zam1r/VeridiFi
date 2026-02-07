@@ -67,6 +67,7 @@ contract FtsoV2PriceConsumer {
         (price, , timestamp) = ftsoV2.getFeedById(feedId);
 
         // Check if the price data is fresh (less than 5 seconds old)
+        // This ensures we only execute trades with recent price data
         if (block.timestamp - timestamp < 5) {
             success = true;
         } else {
