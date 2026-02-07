@@ -2,7 +2,7 @@
 pragma solidity >=0.8.0 <0.9.0;
 
 import {FtsoV2Interface} from "@flarenetwork/flare-periphery-contracts/coston2/FtsoV2Interface.sol";
-import "@flarenetwork/flare-periphery-contracts/coston2/util-contracts/userInterfaces/IContractRegistry.sol";
+import {ContractRegistry} from "@flarenetwork/flare-periphery-contracts/coston2/ContractRegistry.sol";
 
 contract VeridiFiCore {
     IFtsoV2 public ftsoV2;
