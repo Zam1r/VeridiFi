@@ -7,7 +7,7 @@ import {ContractRegistry} from "@flarenetwork/flare-periphery-contracts/coston2/
 contract VeridiFiCore {
     FtsoV2Interface public ftsoV2;
 
-    // Official 2026 Coston2 Feed IDs
+    // Official 2026 Coston2 Feed IDs for price feeds
     bytes21 public constant BTC_USD = 0x014254432f55534400000000000000000000000000;
     bytes21 public constant XRP_USD = 0x015852502f55534400000000000000000000000000;
 
