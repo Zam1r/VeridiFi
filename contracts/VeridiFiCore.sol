@@ -16,7 +16,7 @@ contract VeridiFiCore {
         ftsoV2 = ContractRegistry.getFtsoV2();
     }
 
-    function getLatestPrices() external view returns (
+    function getLatestPrices() external returns (
         uint256 btcPrice, 
         int8 btcDecimals, 
         uint256 xrpPrice, 
