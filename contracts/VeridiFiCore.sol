@@ -12,10 +12,8 @@ contract VeridiFiCore {
     bytes21 public constant XRP_USD = 0x015852502f55534400000000000000000000000000;
 
     constructor() {
-        // Enshrined Registry Address for all Flare Networks
-        contractRegistry = IContractRegistry(0xaD67FE66660Fb8dFE9d6b1b4240d8650e30F6019);
-        // Dynamically fetch FTSO v2 address
-        ftsoV2 = IFtsoV2(contractRegistry.getContractAddressByName("FtsoV2"));
+        // Get FTSO v2 interface using ContractRegistry helper
+        ftsoV2 = ContractRegistry.getFtsoV2();
     }
 
     function getLatestPrices() external view returns (
